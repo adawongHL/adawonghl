@@ -1,9 +1,9 @@
 <h1 align="center">
   Hi, I'm Ada! 
 </h1>
-<p align="center">🌔 Building tech to serve people</p>
+<h4 align="center">🌔 Building tech to serve people</p>
 
-<h6 align="center">https://adawonghl.github.io/</h6>
+<h5 align="center">https://adawonghl.github.io/</h6>
 
 <p align="center">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="python" width="30" height="30" />
